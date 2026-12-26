@@ -1,12 +1,12 @@
 ---
-title: "応用情報の科目Bの結果を待ちながら、E資格の勉強を始めます"
+title: 応用情報の科目Bの結果を待ちながら、E資格の勉強を始めます
 tags:
-  - E資格
-  - ディープラーニング
+  - Ｅ資格
+  - DeepLearning
   - 学習記録
 private: false
-updated_at: ""
-id: null
+updated_at: '2026-12-26T13:40:48+09:00'
+id: 7b0fd0d860c408fa30b0
 organization_url_name: null
 slide: false
 ignorePublish: false
